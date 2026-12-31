@@ -1,0 +1,10 @@
+.install{display:flex;flex-direction:column;gap:10px;background:var(--sage);color:var(--ink);border-radius:16px;padding:16px 18px;font:400 15px/1.55 var(--f-ui)}
+.install b{font-weight:800;color:var(--deep)}
+.install strong{font:900 17px/1.3 var(--f-ui);color:var(--deep)}
+.install ol{margin:0;padding-left:20px}
+.install .row{display:flex;gap:8px;flex-wrap:wrap}
+.install button{min-height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--deep);color:#fff;font:800 15px var(--f-ui);cursor:pointer}
+.install button.later{background:transparent;color:var(--deep)}
+/* Template cards on an iPad: wide enough that the edit button never covers the rest time. */
+.cards.small{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.cards.small .card .spec{padding-right:44px}
