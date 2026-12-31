@@ -1,7 +1,7 @@
 // Offline support: every file is stored on the device at install, and always served from there.
 // The build script fills in VERSION and FILES; a new VERSION is what makes devices update
 // (downloaded in the background, used from the next launch, never in the middle of a round).
-const VERSION = "6763bc44febd";
+const VERSION = "eb8ccca3c406";
 const FILES = ["./","fonts/montserrat-latin-600-normal.woff2","fonts/montserrat-latin-800-normal.woff2","fonts/montserrat-latin-900-normal.woff2","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","manifest.webmanifest","pwa.css","pwa.js"];
 const PREFIX = "spiral-timer-";
 const CACHE = PREFIX + VERSION;
